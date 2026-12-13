@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgriSathi AI - practical AI-powered agricultural assistance for farmers.">
+  <title>AgriSathi AI | Smart Agricultural Assistance</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AgriSathi home">
+      <span class="brand-mark">A</span>
+      <span>AgriSathi <small>SMART AGRICULTURE</small></span>
+    </a>
+    <div class="top-actions">
+      <span class="status"><i></i> AI assistant</span>
+      <select id="language" aria-label="Choose language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SMARTER FARMING STARTS HERE</p>
+        <h1>Grow better.<br><span>Farm smarter.</span></h1>
+        <p class="hero-text">Get practical agricultural guidance and a preliminary AI review of crop photos — in a language that works for you.</p>
+        <a class="primary-link" href="#tools">Explore tools <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="plant plant-one">♣</div><div class="plant plant-two">♣</div>
+        <div class="art-label">Technology for every field</div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading">
+        <p class="eyebrow">AGRICULTURE TOOLS</p>
+        <h2>How can we help today?</h2>
+        <p>Choose a tool to get started.</p>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-icon">✦</div>
+          <h3>Ask AgriSathi</h3>
+          <p>Ask questions about crops, soil, irrigation, pests, and farming practices.</p>
+          <form id="chat-form">
+            <label for="question">Your farming question</label>
+            <textarea id="question" rows="4" maxlength="3000" placeholder="Example: Why are the leaves on my tomato plant turning yellow?" required></textarea>
+            <button class="button" id="chat-submit" type="submit">Ask AI <span>→</span></button>
+          </form>
+          <div class="result" id="chat-result" aria-live="polite"></div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon">⌁</div>
+          <h3>Crop photo review</h3>
+          <p>Upload a clear crop photo for a preliminary visual assessment.</p>
+          <form id="analyze-form">
+            <label for="crop">Crop name (optional)</label>
+            <input id="crop" type="text" maxlength="100" placeholder="e.g. Tomato">
+            <label for="location">Your location (optional)</label>
+            <input id="location" type="text" maxlength="150" placeholder="e.g. Siliguri, West Bengal">
+            <label class="upload-box" for="crop-image">
+              <span class="upload-symbol">＋</span>
+              <strong id="file-label">Choose crop image</strong>
+              <small>JPG, PNG or WEBP · Maximum 5 MB</small>
+              <input id="crop-image" type="file" accept="image/jpeg,image/png,image/webp" required>
+            </label>
+            <img id="image-preview" alt="Selected crop preview" hidden>
+            <button class="button" id="analyze-submit" type="submit">Review image <span>→</span></button>
+          </form>
+          <div class="result" id="analyze-result" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="notice">
+      <strong>Important:</strong> AI results are preliminary information, not a confirmed crop diagnosis. Image quality, crop variety, weather, and local conditions can affect results. Confirm serious problems with a qualified local agriculture expert before taking action.
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="/"><span class="brand-mark">A</span><span>AgriSathi <small>SMART AGRICULTURE</small></span></a>
+    <p>Built to make agricultural knowledge easier to access.</p>
+    <small>© <span id="year"></span> AgriSathi AI · Prototype</small>
+  </footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
